@@ -1,0 +1,5 @@
+__pycache__/
+# Pliki gry są objęte prawami autorskimi i nie mogą tu trafić.
+*.asf
+*.avi
+*.exe
